@@ -35,7 +35,7 @@ INSERT INTO Products VALUES (2, 'Desk Chair', 'Perabot', 199.99);
 INSERT INTO Products VALUES (3, 'Printer', 'Elektronik', 299.99);
 INSERT INTO Products VALUES (4, 'Bookshelf', 'Perabot', 149.99);
 
--- 3. show product-price![alt text](image.png)
+-- 3. show product-price!
 SELECT product_name, price 
 FROM Products 
 ORDER BY price DESC;
@@ -77,7 +77,7 @@ FROM Products p
 LEFT JOIN OrderDetails od ON p.product_id = od.product_id
 WHERE od.product_id IS NULL;
 
--- 11.
+-- 11.stok produk
 CREATE VIEW CurrentStockStatus AS
 SELECT p.product_name, i.quantity, i.location
 FROM Products p
