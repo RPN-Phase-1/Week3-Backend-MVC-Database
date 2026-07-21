@@ -1,0 +1,114 @@
+GET http://localhost:3000
+
+#############################
+# CONTACT
+#############################
+
+# GET Contact
+GET http://localhost:3000/api/contact
+
+
+###
+
+# POST Contact
+POST http://localhost:3000/api/contact
+
+{
+    "name": "Adit",
+    "phoneNumber": "000",
+    "company": "-",
+    "email": "adit@mail.com"
+}
+
+###
+
+# GET Contact By Id
+GET http://localhost:3000/api/contact/1
+
+###
+
+# PUT Contact By Id
+PUT http://localhost:3000/api/contact/1
+
+{
+    "name": "Adit Edit",
+    "phoneNumber": "000E",
+    "company": "-E",
+    "email": "adit@mail.com"
+}
+
+###
+
+# DELETE Contact By Id
+DELETE http://localhost:3000/api/contact/1
+
+#############################
+# GROUP
+#############################
+
+# GET groups
+GET http://localhost:3000/api/groups
+
+
+###
+
+# POST groups
+POST http://localhost:3000/api/groups
+
+{
+    "groupName": "adit-group-2"
+}
+
+###
+
+# GET groups By Id
+GET http://localhost:3000/api/groups/1
+
+###
+
+# PUT groups By Id
+PUT http://localhost:3000/api/groups/1
+
+{
+    "groupName": "adit-group-edit"
+}
+
+
+###
+
+# DELETE groups By Id
+DELETE http://localhost:3000/api/groups/1
+
+#############################
+# CONTACT GROUP
+#############################
+
+# GET contactGroup
+GET http://localhost:3000/api/contactGroup
+
+
+###
+
+# POST contactGroup
+POST http://localhost:3000/api/contactGroup
+
+{
+    "contactId": 2,
+    "groupId": 2
+}
+
+###
+
+# PUT contactGroup By Id
+PUT http://localhost:3000/api/contactGroup/1
+
+{
+    "groupName": "adit-group-edit"
+}
+
+
+###
+
+# DELETE contactGroup By Id
+DELETE http://localhost:3000/api/contactGroup/1
+
