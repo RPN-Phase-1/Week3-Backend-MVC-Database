@@ -10,10 +10,10 @@ mengerjakan soal ini.
 - Orders
 
 2. Masukkan data berikut ke dalam Colections Products dengan isi data `(_id, product_name, category, price)` :
-   - (1, 'Laptop', 'Elektronik', 999,99)
-   - (2, 'Meja Kursi', 'Perabot', 199,99)
-   - (3, 'Printer', 'Elektronik', 299,99)
-   - (4, 'Rak Buku', 'Perabot', 149,99)
+   - (1, 'Laptop', 'Elektronik', 999.99)
+   - (2, 'Meja Kursi', 'Perabot', 199.99)
+   - (3, 'Printer', 'Elektronik', 299.99)
+   - (4, 'Rak Buku', 'Perabot', 149.99)
 
 3. Tulis query untuk menampilkan semua produk beserta nama dan harganya, diurutkan berdasarkan harga dalam urutan menaik (Asceding).
 
@@ -46,7 +46,7 @@ Expected output:
 ]
 ```
 
-6. Perbarui harga 'Laptop' menjadi 1099,99.
+6. Perbarui harga 'Laptop' menjadi `1099.99`.
 
 7. Tuliskan query untuk menghitung nilai total inventaris pada setiap gudang.
 
