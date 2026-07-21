@@ -8,18 +8,18 @@ mengerjakan soal ini.
   -  Orders
 
 2. Masukkan data berikut ke dalam Colections Products dengan isi data `(_id, product_name, category, price)` :
-    - (1, 'Laptop', 'Elektronik', 999,99)
-    - (2, 'Meja Kursi', 'Perabot', 199,99)
-    - (3, 'Printer', 'Elektronik', 299,99)
-    - (4, 'Rak Buku', 'Perabot', 149,99)
+    - (1, 'Laptop', 'Elektronik', 999.99)
+    - (2, 'Meja Kursi', 'Perabot', 199.99)
+    - (3, 'Printer', 'Elektronik', 299.99)
+    - (4, 'Rak Buku', 'Perabot', 149.99)
   
 3. Tulis query untuk menampilkan semua produk beserta nama dan harganya, diurutkan berdasarkan harga dalam urutan menaik (Asceding).
 
 Expected output:
 ```json
 [
-  { "product_name": "Bookshelf", "price": 149.99 },
-  { "product_name": "Desk Chair", "price": 199.99 },
+  { "product_name": "Rak Buku", "price": 149.99 },
+  { "product_name": "Meja Kursi", "price": 199.99 },
   { "product_name": "Printer", "price": 299.99 },
   { "product_name": "Laptop", "price": 999.99 }
 ]
@@ -35,22 +35,22 @@ Expected output:
 Expected output:
 ```json
 [
-  { "product_name": "Laptop", "quantity": 50, "location": "Warehouse A" },
-  { "product_name": "Desk Chair", "quantity": 30, "location": "Warehouse B" },
-  { "product_name": "Printer", "quantity": 20, "location": "Warehouse A" },
-  { "product_name": "Bookshelf", "quantity": 40, "location": "Warehouse B" }
+  { "product_name": "Laptop", "quantity": 50, "location": "Gudang A" },
+  { "product_name": "Meja Kursi", "quantity": 30, "location": "Gudang B" },
+  { "product_name": "Printer", "quantity": 20, "location": "Gudang A" },
+  { "product_name": "Rak Buku", "quantity": 40, "location": "Gudang B" }
 ]
 ```
 
-6. Perbarui harga 'Laptop' menjadi 1099,99.
+6. Perbarui harga 'Laptop' menjadi `1099.99`.
 
 7. Tuliskan query untuk menghitung nilai total inventaris pada setiap gudang.
 
 Output yang diharapkan (setelah pembaruan harga pada pertanyaan 6):
 ```json
 [
-  { "_id": "Warehouse A", "total_value": 60999.80 },
-  { "_id": "Warehouse B", "total_value": 11999.60 }
+  { "_id": "Gudang A", "total_value": 60999.80 },
+  { "_id": "Gudang B", "total_value": 11999.60 }
 ]
 ```
 
