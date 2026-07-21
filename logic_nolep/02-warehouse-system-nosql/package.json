@@ -1,0 +1,18 @@
+{
+  "name": "02-warehouse-system-nosql",
+  "private": true,
+  "module": "src/demo.js",
+  "type": "module",
+  "scripts": {
+    "prestart": "docker compose up -d",
+    "start": "node src/demo.js",
+    "stop": "docker compose down"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {},
+  "dependencies": {
+    "mongodb": "^7.5.0"
+  }
+}

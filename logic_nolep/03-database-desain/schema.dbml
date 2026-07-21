@@ -1,0 +1,56 @@
+// =====================================================
+// Database Desain - Sistem Manajemen Perusahaan
+// Buka di https://dbdiagram.io/d
+// =====================================================
+
+Table Karyawan {
+  id_karyawan int [pk, increment]
+  nama varchar(100) [not null]
+  posisi varchar(50) [not null]
+  gaji_per_jam decimal [not null]
+  tanggal_masuk date [not null]
+  id_manager int [ref: > Karyawan.id_karyawan]
+}
+
+Table Project {
+  id_project int [pk, increment]
+  nama_project varchar(200) [not null]
+  deskripsi text
+  anggaran decimal [not null]
+  deadline date
+  status varchar(20) [default: 'doing']
+  id_manager int [not null, ref: > Karyawan.id_karyawan]
+}
+
+Table Tugas {
+  id_tugas int [pk, increment]
+  nama_tugas varchar(200) [not null]
+  deskripsi text
+  deadline date
+  status varchar(20) [default: 'pending']
+  id_karyawan int [not null, ref: > Karyawan.id_karyawan]
+  id_project int [not null, ref: > Project.id_project]
+}
+
+Table ProjectKaryawan {
+  id_project_karyawan int [pk, increment]
+  id_project int [not null, ref: > Project.id_project]
+  id_karyawan int [not null, ref: > Karyawan.id_karyawan]
+  jam_kerja int [default: 0]
+}
+
+Table Absensi {
+  id_absensi int [pk, increment]
+  id_karyawan int [not null, ref: > Karyawan.id_karyawan]
+  tanggal date [not null]
+  jam_masuk time
+  jam_keluar time
+  status varchar(10) [default: 'hadir']
+}
+
+Table KeuanganProject {
+  id_keuangan int [pk, increment]
+  id_project int [unique, not null, ref: > Project.id_project]
+  total_pendapatan decimal [default: 0]
+  total_pengeluaran decimal [default: 0]
+}
