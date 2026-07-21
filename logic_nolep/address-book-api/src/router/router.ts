@@ -5,18 +5,24 @@ import { ContactGroupController } from "../controllers/contactGroupController.js
 
 const router = Router();
 
-router.get('/contacts', ContactController.getAllContacts);
-router.post('/contacts', ContactController.addContact);
-router.put('/contacts/:id', ContactController.updateContact);
-router.delete('/contacts/:id', ContactController.deleteContact);
+router
+    .route("/contact")
+    .get(ContactController.getAllContacts)
+    .post(ContactController.addContact);
 
-router.get('/groups', GroupController.getAllGroups);
-router.post('/groups', GroupController.addGroup);
-router.put('/groups/:id', GroupController.updateGroup);
-router.delete('/groups/:id', GroupController.deleteGroup);
+router.put("/contact/:id", ContactController.updateContact);
+router.delete("/contact/:id", ContactController.deleteContact);
 
-router.post('/contact-groups', ContactGroupController.addContactGroup);
-router.put('/contact-groups/:id', ContactGroupController.updateContactGroup);
-router.delete('/contact-groups/:id', ContactGroupController.deleteContactGroup);
+router
+    .route("/groups")
+    .get(GroupController.getAllGroups)
+    .post(GroupController.addGroup);
+
+router.put("/groups/:id", GroupController.updateGroup);
+router.delete("/groups/:id", GroupController.deleteGroup);
+
+router.post("/contactGroup", ContactGroupController.addContactGroup);
+router.put("/contactGroup/:id", ContactGroupController.updateContactGroup);
+router.delete("/contactGroup/:id", ContactGroupController.deleteContactGroup);
 
 export default router;

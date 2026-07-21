@@ -1,3 +1,8 @@
+CREATE TABLE role (
+    id_role INTEGER PRIMARY KEY,
+    role_name VARCHAR(50) NOT NULL
+);
+
 CREATE TABLE employee (
     id_employee INTEGER PRIMARY KEY,
     name VARCHAR(50) NOT NULL,
@@ -7,11 +12,6 @@ CREATE TABLE employee (
         FOREIGN KEY(id_role)
         REFERENCES role(id_role)
         ON DELETE CASCADE
-);
-
-CREATE TABLE role (
-    id_role INTEGER PRIMARY KEY,
-    role_name VARCHAR(50) NOT NULL
 );
 
 CREATE TABLE project (

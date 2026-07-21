@@ -15,6 +15,10 @@ export class GroupsController {
     static async addGroups(groupName: string) {
         try {
             const newGroups = await GroupsModel.create(groupName);
+            if (!newGroups) {
+                View.renderError(new Error("Failed to create group."));
+                return;
+            }
             View.renderSuccess(`Group ${newGroups.groupName} created with ID ${newGroups.id}`);
         } catch (err) {
             View.renderError(err);

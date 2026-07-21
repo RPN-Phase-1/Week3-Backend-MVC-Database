@@ -1,1 +1,1 @@
-CREATE DATABASE database_warehouse;
+CREATE DATABASE warehouse;

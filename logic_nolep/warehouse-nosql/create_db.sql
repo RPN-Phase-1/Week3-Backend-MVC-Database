@@ -1,1 +1,1 @@
-use database_warehouse
+use warehouse

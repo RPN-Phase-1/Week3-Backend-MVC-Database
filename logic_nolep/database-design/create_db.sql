@@ -1,1 +1,1 @@
-CREATE DATABASE design_database;
+CREATE DATABASE company_management;

@@ -5,7 +5,11 @@ export class GroupContactController {
     static async addGroupContact(ContactId: number, GroupId: number) {
         try {
             const newGroupContact = await GroupContactModel.create(ContactId, GroupId);
-            View.renderSuccess(newGroupContact);
+            if (!newGroupContact) {
+                View.renderError(new Error("Failed to link contact to group."));
+                return;
+            }
+            View.renderSuccess(`ContactGroups created with ID ${newGroupContact.id} (Contact ${newGroupContact.ContactId} <-> Group ${newGroupContact.GroupId})`);
         } catch (err) {
             View.renderError(err);
         }

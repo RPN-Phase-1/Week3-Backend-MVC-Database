@@ -14,6 +14,10 @@ export class ContactController {
     static async addContact(name: string, phone: string, company: string, email: string) {
         try {
             const newContact = await ContactModel.create(name, phone, company, email);
+            if (!newContact) {
+                View.renderError(new Error("Failed to create contact."));
+                return;
+            }
             View.renderSuccess(`Contact ${newContact.name} created with ID ${newContact.id}`);
         } catch (err) {
             View.renderError(err);
